@@ -5,6 +5,9 @@ This Wiki is the second part of the final project for the DTU course Social grap
 
 The website contains our analysis, it tells the story about the data that we're interested in. The website is not technical, but rather aiming at using visualization and explanation to get our insights across to a non-scientific reader.
 
+### Idea
+The general idea of the project is to investigate..
+
 ## Wiki
 This Wiki includes..
 
