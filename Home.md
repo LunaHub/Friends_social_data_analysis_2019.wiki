@@ -8,12 +8,10 @@ The website contains our analysis, it tells the story about the data that we're 
 ## Wiki
 This Wiki includes..
 
-A 3 minute movie, which explains the central idea/concept can be found here (put link here).
-
 ## Data
-The data used for this project can be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/data) or from [Hardvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?id=3047332).
+The data used for this project can be downloaded from the [repository](https://github.com/LunaHub/Friends_social_data_analysis_2019/tree/master/data) or bt scrabbing this [link](https://fangj.github.io/friends/?fbclid=IwAR2vf_96q737D1Q-z45fe8obSGk_iWVhCtdKAaz6hP6PA8B0W4udjwcUxAI).
 
 Some more about the data..
 
 ## Explainer notebook
-Further more an explanatory notebook can also be downloaded from the [repository](https://github.com/LunaHub/TopMostTwitter_Social_Graphs_2019/tree/master/explanatory_notebook) or seen here (put link here)
+Further more an explanatory notebook can also be downloaded from the [repository](https://github.com/LunaHub/Friends_social_data_analysis_2019/tree/master/Jupyter_notebook) or seen here (put link here)
